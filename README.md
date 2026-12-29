@@ -2,7 +2,7 @@
 
 Algorithms | Time Complexity
 ------------- | -----------------------
-Euclid’s Algorithm   |  $O(log_{min(a, b)})$
+Euclid’s Algorithm   |  $O(log(min(a, b)))$
 Middle-school procedure | $O(\sqrt{n})$
 Maximum Element | $O(n)$
 Matrix Multiplication | $O(n^3)$
@@ -13,23 +13,23 @@ Counting bits | $O(log(n))$
 The Tower of Hanoi Puzzle | $2^n$
 String Matching | $O(n \times m)$
 Closest-Pair by Brute-force| $O(n ^ 2)$
-Closest-Pair by devide and conquer| $O(n \times log^2(n))$
-Convex-hull Problem by Brute-force |  $O(n ^ 2)$
-Convex-hull Problem by devide and conquer |  $O(n \times log^2(n))$
+Closest-Pair by divide and conquer| $O(n \times log^2(n))$
+Convex-hull Problem by Brute-force |  $O(n ^ 3)$
+Convex-hull Problem by divide and conquer |  $O(n \times log(n))$
 Traveling Salesman Problem | $O(n!)$
 The Assignment Problem | $O(n!)$
 Knapsack Problem | $2 ^ n$
 Decrease by constant factor | $O(log(n))$
 Multiplication à la russe | $O(log(n))$
 Exponentiation by Squaring| $O(log(n))$
-Lumoto Partition | $O(n)$ or $O(r - l)$
+Lomuto Partition | $O(n)$ or $O(r - l)$
 Pre-Order | $O(n)$
 In-Order|$O(n)$
-Pre-Order|$O(n)$
+Post-Order|$O(n)$
 First Multiplication of Large Integers | $O(n^2)$
 Second Multiplication of Large Integers | $O(n^{1.585})$ 
-BFS | $O(v)$ or $O(b ^ d)$
-DFS | $O(b ^ m)$
+BFS | $O(V + E)$ or $O(b ^ d)$
+DFS | $O(V + E)$ or $O(b ^ m)$
 
 ---
 
@@ -114,7 +114,7 @@ So, in here - basically  $O(b^d)$  is a  _subset_  of  $O(V+E)$, and is more inf
  **Paths**
 -	A path from vertex $u$ to $v$ of a graph $G$ is defined as a sequence of adjacent (connected by an edge) vertices that starts with $u$ and ends with $v$.
 
-- Simple paths: All edges of a path are distinct.
+- Simple paths: All vertices of a path are distinct.
 
 -  Path lengths: the number of edges, or the number of vertices – 1.
 
@@ -219,7 +219,7 @@ Model type | Hierarchical | Network
 
 ---
 
-**Uniformed search strategies**
+**Uninformed search strategies**
 - The uninformed search (also called blind search or unguided search).
 
 - Blind search means that the strategies have no additional information about states beyond that provided in the problem definition.
@@ -231,8 +231,7 @@ Model type | Hierarchical | Network
 	- Uniform-cost search
 	- Depth-first search
 	- Depth-limited search
-	- Iterative deepening depth-
-	- first search
+	- Iterative deepening depth-first search
 	- Bidirectional search
 
 ---
@@ -249,7 +248,7 @@ Model type | Hierarchical | Network
 	- =  $O (b^d)$
 - Space Complexity
 	- how many nodes can be in the queue (worst-case)?
-	- at depth d there are bd unexpanded nodes in the $Q = O (b^d)$
+	- at depth d there are $b^d$ unexpanded nodes in the $Q = O (b^d)$
 
 - **complete, optimal**
 
