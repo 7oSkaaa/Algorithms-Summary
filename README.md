@@ -473,5 +473,5 @@ Examples:
 ---
 
 <p align="center">  
-<img src="https://cdn2.iconfinder.com/data/icons/font-awesome/1792/code-512.png" alt="Code icon" width="15"> with <img src="https://cdn-icons-png.flaticon.com/512/2077/2077502.png" alt="heart icon" width="15"> by <a href="https://cutt.ly/Ahmed_Hossam_Website" target="_blank">Ahmed Hossam</a> 
+<img src="https://cdn2.iconfinder.com/data/icons/font-awesome/1792/code-512.png" alt="Code icon" width="15"> with <img src="https://cdn-icons-png.flaticon.com/512/2077/2077502.png" alt="heart icon" width="15"> by <a href="https://7oskaaa.github.io/portfolio/" target="_blank">Ahmed Hossam</a> 
 </p>
